@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding:0;
+}
+
+
+.nav-top{
+    width: 1600px;
+    height: 40px;
+    /* background-color:rgb(185, 48, 48); */
+    margin-left: 16px;
+    margin-top: 32px;
+    display: flex;
+    justify-content: space-between; 
+    
+}
+.left-nav{
+    display: flex;
+}
+.left-nav-left{
+    height: 40px;
+    width: 160px;
+    background-color: #3F007E;
+
+}
+.left-nav-right{
+    display:flex;
+    gap:8px;
+    margin-left: 24px;
+
+}
+.nav-smallbox{
+    height: 40px;
+    width: 56px;
+    background-color: #3F007E;   
+}
+
+.right-nav{
+    display: flex;
+    gap: 32px;
+}
+.right-nav-left{
+    display: flex;
+    justify-content: space-between;
+    width: 371px;
+    height: 30px;
+    background-color:#D9D9D9;
+    border:5px solid #3F007E;
+    border-radius:16px;
+
+
+}
+.right-nav-right{
+    height: 40px;
+    width:40px;
+    border-radius: 50%;
+    background-color: #3F007E;
+}
+.rnl-left{
+    height: 20.4px;
+    width: 20.4px;
+    background-color: #D9D9D9;
+ 
+    border: 5px solid #3F007E ;
+   
+    
+}
+.tags{
+    display: flex;
+    /* background-color: rgb(95, 25, 25); */
+    height: 32px;
+    width: 1400px;
+    margin-left: 100px;
+    margin-top: 16px;
+    gap: 12px;
+
+}
+.curvedrect{
+height: 32px;
+width: 79px;
+border-radius: 24px;
+background-color: #3F007E;
+
+}
+.bb-mother{
+    display: flex;
+    height: 321px;
+    width: 1502px;
+    margin-top: 16px;
+    background-color: white;
+    gap:16px;
+    margin-left: 49px;
+}
+.big-box{
+    width: 489px;
+    height: 321px;
+    background-color: #3F007E;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+    gap: 6px;
+    
+    
+}
+
+.mbox{
+    width: 64px;
+    height: 56px;
+    border-radius: 18px;
+    background-color: #D9D9D9;
+    margin-bottom: 16px;
+    margin-inline-start: 12px;
+    
+    
+}
+.navbottom{
+    height: 40px;
+    width: 285px;
+    background-color: #3F007E;
+    margin-top: 32px;
+    margin-left: 16px;
+}
+.navdownhdr{
+    height: 133px;
+    width: 1600px;
+    background-color: white;
+    margin-top: 32px;
+    
+    display: flex;
+    gap:16px;
+    margin-left: 16px;
+    
+}
+.navdownhdrtop{
+    /* width: 388px;*/
+    height: 150px; 
+    background-color: #3F007E;
+    
+    
+}
+
+.topup{
+     width: 388px;
+    height: 141px;
+    background-color:#3F007E;
+    margin-left: 8px;
+}
+/* inside the topup section  */
+
+.bigline{
+    height: 16px;
+    width: 170px;
+    background-color: #D9D9D9;
+    margin-top: 8px;
+}
+.subline{
+    display: flex;
+    
+}
+.smallline1{
+    width: 24px;
+    height: 16px;
+    background-color: #D9D9D9;
+    margin-top: 8px;
+}
+.smallline2{
+    width: 48px;
+    height: 16px;
+    background-color: #D9D9D9;
+    margin-top: 8px;
+    margin-left: 8px;
+}
+.subline2{
+    display: flex;
+}
+.smallline3{
+    width: 24px;
+    height: 16px;
+    background-color: #D9D9D9;
+    margin-top: 8px;
+}
+.smallline4{
+    width: 48px;
+    height: 16px;
+    background-color: #D9D9D9;
+    margin-top: 8px;
+    margin-left: 8px;
+}
+.thinline{
+    width: 170px;
+    height: 8px;
+    background-color: #D9D9D9;
+    margin-top: 8px;
+}
+.topdown{
+    display:flex;
+    justify-content:space-between;
+    
+
+}
+.topdown-left{
+    width: 80px;
+    height: 12px;
+    background-color: #D9D9D9;
+    margin-top: 32px;
+}
+.topdown-right{
+    display: flex;
+    gap: 4px;
+    margin-right: 8px;
+    
+
+}
+.lombaline{
+    width: 97px;
+    height: 12px;
+    background-color: #D9D9D9;
+    margin-top:32px ;
+    
+
+}
+
+.navdown{
+    display: flex;
+
+ 
+}
+
+
+.gridboxes_mother{
+    height: 387px;
+    width: 1600px;
+    /* background-color: burlywood; */
+    margin-left: 32px;
+    display: flex;
+    gap:76px;
+    margin-top: 48px;
+}
+.gridbox1{
+    height: 387px;
+    width: 324px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    background-color: #D9D9D9;
+    border: 4px solid black;
+    
+    
+
+
+}
+
+.agrid{
+    grid-column: 1,2;
+    grid-row: 1,2;
+    border:4px solid black
+}
+
+.bgrid{
+    grid-column: 1,2;
+    grid-row: 2,3;
+    border:4px solid black
+}
+
+.cgrid{
+    grid-column: 2,3;
+    grid-row: 2,3;
+    border:4px solid black
+}
+
+.dgrid{
+    grid-column: 1,2;
+    grid-row: 1,2;
+    border:4px solid black
+}
